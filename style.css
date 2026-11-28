@@ -1,0 +1,373 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* Dark grey rounded-bottom header container matching reference */
+.header-container {
+  background-color: #4a4a4a;
+  color: #ffffff;
+  width: calc(100% - 24px);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px 36px;
+  border-radius: 0 0 12px 12px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+}
+
+.header-container--compact {
+  padding: 20px 24px 24px;
+}
+
+.college-logo {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 14px;
+}
+
+.main-title {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: #ffffff;
+}
+
+.student-info {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.subtitle {
+  margin: 0 0 28px;
+  font-size: 0.96rem;
+  font-weight: 400;
+  color: #f0f0f0;
+}
+
+.header-container--compact .subtitle {
+  margin-bottom: 14px;
+}
+
+/* Centered rows of blue rounded day buttons */
+.days-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.day-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 82px;
+  padding: 9px 15px;
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.day-btn:hover,
+.day-btn:focus-visible {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.35);
+  outline: none;
+}
+
+.day-btn.active-day {
+  background-color: #0056b3;
+  border-color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35);
+}
+
+/* Training & Project Overview on Homepage */
+.overview-container {
+  width: calc(100% - 24px);
+  max-width: 1060px;
+  margin: 28px auto 36px;
+  padding: 22px 26px;
+  background-color: #f8f9fa;
+  border: 1px solid #e2e6ea;
+  border-radius: 10px;
+}
+
+.overview-heading {
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #333333;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 6px;
+  display: inline-block;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px 24px;
+  font-size: 0.94rem;
+}
+
+.detail-item strong {
+  color: #333333;
+}
+
+.project-banner {
+  margin-top: 14px;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-left: 4px solid #007bff;
+  border-radius: 4px;
+  font-size: 0.96rem;
+}
+
+/* Daily Page Styles */
+.current-day-banner {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 6px 16px;
+  background-color: #007bff;
+  color: #ffffff;
+  border-radius: 20px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.day-strip-wrapper {
+  width: calc(100% - 24px);
+  max-width: 960px;
+  margin: 18px auto 0;
+  text-align: center;
+}
+
+.day-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.day-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #333333;
+  background-color: #eef1f4;
+  border: 1px solid #d5dbe1;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.day-pill:hover {
+  background-color: #d6e7ff;
+  color: #0056b3;
+}
+
+.day-pill.current {
+  background-color: #007bff;
+  color: #ffffff;
+  border-color: #0056b3;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 123, 255, 0.35);
+}
+
+.diary-main {
+  width: calc(100% - 24px);
+  max-width: 960px;
+  margin: 18px auto 40px;
+}
+
+.diary-card {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 26px 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.diary-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f0f2f5;
+}
+
+.diary-day-title {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #222222;
+}
+
+.diary-day-badge {
+  display: inline-block;
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 3px 11px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.diary-date {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+.phase-tag {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 4px 12px;
+  background-color: #eaf3ff;
+  color: #0056b3;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.entry-section {
+  margin-bottom: 16px;
+}
+
+.entry-section h2 {
+  margin: 0 0 5px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0056b3;
+}
+
+.entry-section p {
+  margin: 0;
+  font-size: 0.97rem;
+  color: #2c2c2c;
+}
+
+.tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.tool-chip {
+  background-color: #f1f3f5;
+  border: 1px solid #d8dee4;
+  color: #333333;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+/* Bottom Navigation */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid #e9ecef;
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.94rem;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.nav-btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+.nav-btn--home {
+  background-color: #4a4a4a;
+}
+
+.nav-btn--home:hover {
+  background-color: #333333;
+}
+
+.nav-btn--disabled {
+  background-color: #cfd4da;
+  color: #6c757d;
+  pointer-events: none;
+  cursor: default;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 12px 16px 24px;
+  font-size: 0.84rem;
+  color: #6c757d;
+}
+
+@media (max-width: 640px) {
+  .header-container {
+    width: 100%;
+    padding: 22px 14px 28px;
+  }
+
+  .main-title {
+    font-size: 1.55rem;
+  }
+
+  .day-btn {
+    min-width: 72px;
+    padding: 8px 12px;
+    font-size: 0.86rem;
+  }
+
+  .diary-card {
+    padding: 20px 18px;
+  }
+
+  .nav-buttons {
+    flex-wrap: wrap;
+  }
+
+  .nav-btn {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Training TR-102 Report — Jyoti (2302572)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header-container">
+    <img src="gne_logo.png" alt="Guru Nanak Dev Engineering College Logo" class="college-logo" />
+    <h1 class="main-title">Training TR-102 Report</h1>
+    <p class="student-info">By Jyoti, URN 2302572, CRN 2315116</p>
+    <p class="subtitle">Industrial Training on Artificial Intelligence and Machine Learning</p>
+
+    <nav class="days-grid" aria-label="Daily Training Diary Navigation">
+      <a href="Day1.html" class="day-btn" data-day="1">Day 1</a>
+      <a href="Day2.html" class="day-btn" data-day="2">Day 2</a>
+      <a href="Day3.html" class="day-btn" data-day="3">Day 3</a>
+      <a href="Day4.html" class="day-btn" data-day="4">Day 4</a>
+      <a href="Day5.html" class="day-btn" data-day="5">Day 5</a>
+      <a href="Day6.html" class="day-btn" data-day="6">Day 6</a>
+      <a href="Day7.html" class="day-btn" data-day="7">Day 7</a>
+      <a href="Day8.html" class="day-btn" data-day="8">Day 8</a>
+      <a href="Day9.html" class="day-btn" data-day="9">Day 9</a>
+      <a href="Day10.html" class="day-btn" data-day="10">Day 10</a>
+      <a href="Day11.html" class="day-btn" data-day="11">Day 11</a>
+      <a href="Day12.html" class="day-btn" data-day="12">Day 12</a>
+      <a href="Day13.html" class="day-btn" data-day="13">Day 13</a>
+      <a href="Day14.html" class="day-btn" data-day="14">Day 14</a>
+      <a href="Day15.html" class="day-btn" data-day="15">Day 15</a>
+      <a href="Day16.html" class="day-btn" data-day="16">Day 16</a>
+      <a href="Day17.html" class="day-btn" data-day="17">Day 17</a>
+      <a href="Day18.html" class="day-btn" data-day="18">Day 18</a>
+      <a href="Day19.html" class="day-btn" data-day="19">Day 19</a>
+      <a href="Day20.html" class="day-btn" data-day="20">Day 20</a>
+      <a href="Day21.html" class="day-btn" data-day="21">Day 21</a>
+      <a href="Day22.html" class="day-btn" data-day="22">Day 22</a>
+      <a href="Day23.html" class="day-btn" data-day="23">Day 23</a>
+      <a href="Day24.html" class="day-btn" data-day="24">Day 24</a>
+      <a href="Day25.html" class="day-btn" data-day="25">Day 25</a>
+      <a href="Day26.html" class="day-btn" data-day="26">Day 26</a>
+      <a href="Day27.html" class="day-btn" data-day="27">Day 27</a>
+      <a href="Day28.html" class="day-btn" data-day="28">Day 28</a>
+      <a href="Day29.html" class="day-btn" data-day="29">Day 29</a>
+    </nav>
+  </header>
+
+  <main class="overview-container">
+    <h2 class="overview-heading">Training &amp; Project Details</h2>
+    <div class="details-grid">
+      <div class="detail-item"><strong>Student Name:</strong> Jyoti</div>
+      <div class="detail-item"><strong>URN / CRN:</strong> 2302572 / 2315116</div>
+      <div class="detail-item"><strong>College:</strong> Guru Nanak Dev Engineering College, Ludhiana</div>
+      <div class="detail-item"><strong>Department:</strong> Computer Science and Engineering</div>
+      <div class="detail-item"><strong>Training Period:</strong> 22 June to 24 July 2026 (29 Working Days, Sundays Excluded)</div>
+      <div class="detail-item"><strong>Training Duration:</strong> Approximately One Month</div>
+      <div class="detail-item"><strong>Training Field:</strong> Artificial Intelligence and Machine Learning (AI/ML)</div>
+    </div>
+    <div class="project-banner">
+      <strong>Project Title:</strong> Medical Report Summarizer &amp; Drug Interaction Checker using Healthcare RAG
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Industrial Training TR-102 Daily Diary &bull; Guru Nanak Dev Engineering College, Ludhiana
+  </footer>
+
+  <script>
+    (function () {
+      const lastDay = localStorage.getItem("tr102_current_day");
+      const buttons = document.querySelectorAll(".day-btn");
+      if (lastDay) {
+        buttons.forEach((btn) => {
+          if (btn.getAttribute("data-day") === lastDay) {
+            btn.classList.add("active-day");
+            btn.setAttribute("title", "Last viewed training day");
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
